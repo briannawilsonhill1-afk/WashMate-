@@ -20,7 +20,7 @@
     "cors": "^2",
     "drizzle-orm": "catalog:",
     "express": "^5",
-    "http-proxy-middleware": "^4.1.1",
+    "http-proxy-middleware": "^4.2.2",
     "pino": "^9",
     "pino-http": "^10",
     "stripe": "20.0.0",
